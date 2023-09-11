@@ -1,0 +1,35 @@
+## Schetsen
+### Demi
+
+### Duneya
+
+### Maaike
+
+## Fonts
+We hebben gekeken naar fonts die veel worden gebruikt bij sterrenbeeld horoscopen
+<br><img width="245" alt="Scherm­afbeelding 2023-09-11 om 16 11 19" src="https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861144/7ee4ae5a-84aa-4de7-9a17-961311d53d2c">
+
+We hadden besloten dat de onderste het mooiste was en zijn daarna op Google fonts verder gaan kijken naar Fonts die er op lijken:
+<br><img width="572" alt="Scherm­afbeelding 2023-09-11 om 16 11 25" src="https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861144/8210a9ff-4f34-4c20-9ceb-fc3588f04d75">
+
+We hebben besloten dat Elsie het best past bij ons idee, en ook goed aansluit op het lettertype die we hadden gevonden.
+Hierna hebben we de fonts in de style gezet:
+<br><img width="719" alt="Scherm­afbeelding 2023-09-11 om 16 21 34" src="https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861144/f93be829-f48d-4c6c-8714-50ae8037f049">
+
+
+## Kleur
+Duneya had een eerste globale ontwerp gemaakt van hoe de website eruit zou kunnen zien: 
+<br><img width="818" alt="Scherm­afbeelding 2023-09-11 om 16 18 28" src="https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861144/20617ead-4e59-4ff4-b436-63923809a125">
+Ook heeft Duneya inspiratie opgedaan en gekeken naar verschillende ontwerpen voor de kaartjes:
+<br><img width="591" alt="Scherm­afbeelding 2023-09-11 om 16 11 37" src="https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861144/ae78297d-0b57-4584-ac5f-df1672c527ff">
+We hebben dit allemaal gecombineerd en een mooi bijpassend kleurenpallet van gemaakt:
+<br><img width="708" alt="Scherm­afbeelding 2023-09-11 om 16 20 26" src="https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861144/06bfa53d-d252-473c-8aec-a37343ca483b">
+
+## Buttons
+Naast de tekst en kleuren hebben we ook nog een ontwerp gemaakt voor de buttons
+<br><img width="375" alt="Scherm­afbeelding 2023-09-11 om 16 23 48" src="https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861144/08fe51e2-864e-4d39-829e-29f6c2bb1f82">
+
+## Stijlbord
+<img width="823" alt="Scherm­afbeelding 2023-09-11 om 16 22 34" src="https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861144/4b701f98-906d-4a98-839f-2c49b3e0552f">
+
+
