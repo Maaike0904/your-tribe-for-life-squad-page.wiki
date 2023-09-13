@@ -5,6 +5,11 @@
 
 ### Maaike
 
+## ✨Inspiratie✨
+
+![image](https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861166/32d72faf-669e-4f26-b3e6-3ddcee621bdb)
+
+
 ## Fonts
 We hebben gekeken naar fonts die veel worden gebruikt bij sterrenbeeld horoscopen
 <br><img width="245" alt="Scherm­afbeelding 2023-09-11 om 16 11 19" src="https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861144/7ee4ae5a-84aa-4de7-9a17-961311d53d2c">
