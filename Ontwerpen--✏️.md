@@ -15,7 +15,7 @@
 ### Maaike
 Ik ben begonnen met globale ideeën in mijn notities te zetten.
 <br><img width="178" alt="Scherm­afbeelding 2023-09-15 om 15 41 46" src="https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861144/ef733fc4-01e6-4a91-8685-010a869345f5">
-Hierna heb ik de leukste uitgeschetst op papier. 
+<br>Hierna heb ik de leukste uitgeschetst op papier. 
 * Idee 1: Balonnen vliegen omhoog, en als je erop klikt krijg je een foto met een button waarmee je naar het visitekaartje kunt gaan.
 * Idee 2: Donker, maar je muis is een zaklamp. Hiermee ga je opzoek naar de boeven-ogen die verstopt zijn.
 * Idee 3: Vliegtuigjes vliegen van links naar rechts door het scherm, als je erop klikt zie je de mugshot in een soort vliegtuig raampje.
