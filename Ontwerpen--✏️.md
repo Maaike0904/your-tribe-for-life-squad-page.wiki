@@ -13,6 +13,8 @@
 ### Duneya
 
 ### Maaike
+![WhatsApp Image 2023-09-11 at 13 32 11](https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861144/0d77e559-4206-4e39-823c-7be413c53bfd)
+![WhatsApp Image 2023-09-11 at 13 32 12](https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861144/4aba485c-bf99-46a1-a542-bd0a7310c3c8)
 
 ## ✨Inspiratie✨
 
