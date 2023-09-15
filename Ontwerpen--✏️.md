@@ -1,6 +1,15 @@
 ## Schetsen
 ### Demi
 
+![WhatsApp Image 2023-09-15 at 14 50 25 (3)](https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861166/dfcf22e9-69e0-4fca-b621-aa035b7cd79a)
+![WhatsApp Image 2023-09-15 at 14 50 25 (2)](https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861166/d64c2853-0123-442a-90e4-3da31aa0eab7)
+![WhatsApp Image 2023-09-15 at 14 50 25 (1)](https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861166/a0d01e55-48e3-48a4-89dd-6b2a26bde6fe)
+![WhatsApp Image 2023-09-15 at 14 50 25](https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861166/d66c54b6-9fc8-4d41-814e-cf832229d85b)
+![WhatsApp Image 2023-09-15 at 14 50 24 (2)](https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861166/02883a8e-a5f2-4b43-a96c-e4dca03bdb04)
+![WhatsApp Image 2023-09-15 at 14 50 24 (1)](https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861166/d0c8df97-2451-4e37-88af-2b5c43758555)
+![WhatsApp Image 2023-09-15 at 14 50 24](https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/112861166/223af123-c2e7-4399-8681-69e7f6eaf39b)
+
+
 ### Duneya
 
 ### Maaike
