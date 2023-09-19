@@ -11,6 +11,15 @@
 
 
 ### Duneya
+Voor de ontwerpfase van dit project heb ik besloten om met Figma te werken. Ik merkte dat ik nog moeite had met schetsen, dus ben ik op zoek gegaan naar inspiratie voor de squad-pagina. Mijn eerste idee was om een familieboom te gebruiken, gevolgd door een schoolbus, een boekenkast en ten slotte een horoscoopkaartoverzicht. Ondanks dat ik verschillende opties had overwogen, sprak het idee van het horoscoopkaartoverzicht me het meest aan. 
+
+![image](https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/54691201/6cf029ac-2a4f-4b6a-8b4a-7460cf5bd88f)
+
+Ik besloot om dit idee verder uit te werken tot een visueel ontwerp, zodat ik het aan mijn team kon presenteren en hun feedback kon verzamelen. Gelukkig waren ze ook enthousiast over dit concept, en dit maakte me enorm tevreden. Het idee van het horoscoopkaartoverzicht bood een unieke en aantrekkelijke manier om de informatie op de squad-pagina te presenteren, en het paste perfect bij de doelstellingen van ons project.
+
+![image](https://github.com/Maaike0904/your-tribe-for-life-squad-page/assets/54691201/010f361c-d41f-4012-8ca7-949260f3131b)
+
+
 
 ### Maaike
 Ik ben begonnen met globale ideeën in mijn notities te zetten.
