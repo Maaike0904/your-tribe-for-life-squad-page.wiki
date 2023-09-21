@@ -14,8 +14,7 @@ We hebben prettig samengewerkt, de stijl hebben we goed doorgepakt die we hadden
 ### Welke code conventies hebben we toegepast?
 We hebben een styleguide opgezet met fonts, kleuren, buttons met hover. We hebben wel besproken waar we de CSS gingen zetten, waar we alle images zetten, QR code gemaakt en gedeeld met de studenten om de data te kunnen gebruiken in onze website.
 
-### Feedback aan teamleden:
-##  Wat ging er goed?
+### Wat ging er goed?
 Goede planning en veel gebruik gemaakt van het projectboard.
 Goed gehouden aan vaste afspraken die we hebben gemaakt:
 * Communicatie via Whatsapp
