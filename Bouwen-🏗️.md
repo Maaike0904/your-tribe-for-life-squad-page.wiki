@@ -45,7 +45,7 @@ En daarin hebben we een herhaalbare zone 'content relationship' gemaakt om verbi
 
 Met deze configuratie konden we onze website ontwikkelen met Svelte, SvelteKit en Prismic, en de inhoud beheren met Slicemachine. Dit stelde ons in staat om een krachtige website te bouwen die eenvoudig te onderhouden en uit te breiden was.
 
-Nadat we de gegevensmodellen hadden opgezet, gingen we verder met het schrijven van de code. In de 'src/lib' map hebben we een speciale map genaamd 'slices' aangemaakt. Hierin konden we de opmaak van onze data definiëren en verfijnen.
+Nadat we de gegevensmodellen hadden opgezet, gingen we verder met het schrijven van de code.
 
 Binnen de map van de homepagina ('src/routes/home') hebben we een bestand met de naam '+page.svelte' aangemaakt. Dit bestand was voornamelijk bedoeld voor het definiëren van onze HTML-structuur, CSS-styling en JavaScript-logica voor de clientzijde van de website.
 
@@ -82,3 +82,23 @@ export async function load({ fetch, request }) {
 In dit stuk code hebben we de Prismic API-client geïmporteerd en een functie 'load' gedefinieerd die wordt gebruikt om gegevens op te halen vanuit Prismic. We hebben specifieke velden gespecificeerd die we nodig hadden voor onze homepagina en horoscopen.
 
 Dit stelde ons in staat om dynamische gegevens van Prismic te halen en deze te integreren in de HTML-structuur die we hadden gedefinieerd in '+page.svelte'. Op deze manier konden we een flexibele en gegevensgestuurde website ontwikkelen met behulp van Svelte, SvelteKit, Slicemachine en Prismic.
+
+In de 'src/lib' map hebben we een speciale map genaamd 'slices' aangemaakt om de opmaak van onze data verder te definiëren en te verfijnen. Binnen deze map hebben we een bestand genaamd 'index.svelte' gemaakt, waarin we de gegevens van Slicemachine hebben aangeroepen en geïntegreerd in de pagina.
+
+In dit 'index.svelte' bestand gebruikten we een 'each'-lus om door de items in de slice te itereren. Hier is een deel van de code:
+
+```html
+{#each slice.items as item, index}
+  <h2>{item.squadmembers.data.name[0].text}</h2>
+  <div class="top-card-img">
+    <img
+      src={item.squadmembers.data.memberimage.url}
+      alt={item.squadmembers.data.name[0].text}
+    />
+  </div>
+{/each}
+```
+
+Met deze code haalden we de naam van elk squadlid op uit de gegevens en plaatsten deze in een `<h2>`-element. Ook hebben we de afbeelding van elk squadlid opgehaald en deze weergegeven met een `<img>`-element.
+
+Dit stelde ons in staat om de dynamische gegevens van Prismic op een gestructureerde manier in onze website op te nemen. Met Svelte's templating en componenten konden we de data op een intuïtieve manier weergeven en de pagina dynamisch genereren op basis van de inhoud die we hadden gedefinieerd in Slicemachine en Prismic.
