@@ -44,3 +44,41 @@ Het uitdagende deel was om deze gegevens dynamisch in de homepagina te integrere
 En daarin hebben we een herhaalbare zone 'content relationship' gemaakt om verbindingen te maken met onze aangepaste typen. Hierdoor konden we de benodigde gegevens dynamisch en flexibel in de homepagina opnemen.
 
 Met deze configuratie konden we onze website ontwikkelen met Svelte, SvelteKit en Prismic, en de inhoud beheren met Slicemachine. Dit stelde ons in staat om een krachtige website te bouwen die eenvoudig te onderhouden en uit te breiden was.
+
+Nadat we de gegevensmodellen hadden opgezet, gingen we verder met het schrijven van de code. In de 'src/lib' map hebben we een speciale map genaamd 'slices' aangemaakt. Hierin konden we de opmaak van onze data definiëren en verfijnen.
+
+Binnen de map van de homepagina ('src/routes/home') hebben we een bestand met de naam '+page.svelte' aangemaakt. Dit bestand was voornamelijk bedoeld voor het definiëren van onze HTML-structuur, CSS-styling en JavaScript-logica voor de clientzijde van de website.
+
+Echter, om server-side JavaScript code te schrijven en de gegevens van Slicemachine en Prismic op te halen, moesten we een apart bestand genaamd '+page.server.js' aanmaken. Hier hebben we een stuk code geschreven dat er ongeveer als volgt uitzag:
+
+```javascript
+import { createClient } from '@prismicio/client';
+
+export async function load({ fetch, request }) {
+  const client = createClient({ fetch, request });
+
+  const document = await client.getByUID('home', 'home', {
+    'fetchLinks': [
+      'squadmembers.name',
+      'squadmembers.horoscope',
+      'squadmembers.age',
+      'squadmembers.memberimage',
+      'squadmembers.horoscopeimage',
+      'squadmembers.favoritecodelanguage',
+      'squadmembers.squad',
+      'squadmembers.profielcardlink',
+      'horoscoperad.uid',
+      'horoscoperad.title',
+      'horoscoperad.zodiacicon',
+      'horoscoperad.explanationtext',
+      'horoscoperad.horoscopecard'
+    ]
+  });
+  
+  return document.data;
+}
+```
+
+In dit stuk code hebben we de Prismic API-client geïmporteerd en een functie 'load' gedefinieerd die wordt gebruikt om gegevens op te halen vanuit Prismic. We hebben specifieke velden gespecificeerd die we nodig hadden voor onze homepagina en horoscopen.
+
+Dit stelde ons in staat om dynamische gegevens van Prismic te halen en deze te integreren in de HTML-structuur die we hadden gedefinieerd in '+page.svelte'. Op deze manier konden we een flexibele en gegevensgestuurde website ontwikkelen met behulp van Svelte, SvelteKit, Slicemachine en Prismic.
