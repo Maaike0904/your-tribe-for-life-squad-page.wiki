@@ -130,6 +130,8 @@ Toen ik de code op de juiste manier om de for each loop voor de members had geze
 
 let flippedStates = new Array(slice.items.length).fill(false);
 
+// met hieronder de nieuwe functie
+
 function toggleCard(index) {
     flippedStates[index] = !flippedStates[index];
   }
