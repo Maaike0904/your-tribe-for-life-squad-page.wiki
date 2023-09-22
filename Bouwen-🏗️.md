@@ -1,3 +1,8 @@
+#Bouwen
+
+## Het project opzetten
+
+
 Ons project begon met het opzetten van de ontwikkelingsomgeving. We creëerden een nieuw Svelte-project in de huidige directory met het volgende commando:
 
 ```bash
@@ -102,3 +107,34 @@ In dit 'index.svelte' bestand gebruikten we een 'each'-lus om door de items in d
 Met deze code haalden we de naam van elk squadlid op uit de gegevens en plaatsten deze in een `<h2>`-element. Ook hebben we de afbeelding van elk squadlid opgehaald en deze weergegeven met een `<img>`-element.
 
 Dit stelde ons in staat om de dynamische gegevens van Prismic op een gestructureerde manier in onze website op te nemen. Met Svelte's templating en componenten konden we de data op een intuïtieve manier weergeven en de pagina dynamisch genereren op basis van de inhoud die we hadden gedefinieerd in Slicemachine en Prismic.
+
+## Het flippen van de kaartjes
+
+Mijn zelfgevonden materie is [een code voorbeeld](https://codesandbox.io/s/css-flip3d-card-with-two-images-svelte-2gl9c?file=/App.svelte) waarbij er 1 kaartje om wordt geflipt met Svelte. Ik heb dit eerst in [de code](https://github.com/Maaike0904/your-tribe-for-life-squad-page/commit/8fb4d7c4b43f9dd3ee6affa77adfbd57b959ba00) geplaatst. 
+
+
+De code werkt doordat de kaartjes een class met flipped hebben meegekregen. 
+```js
+ <main class:flipped={flippedStates[index]} on:click={() => toggleCard(index)}>](class:flipped on:click="{() => flipped = !flipped}")
+```
+Deze class is ook een variabel en staat nu standaard op false, met een onclick wordt de status veranderd naar true waarbij de class flipped wordt geactiveerd. In de class flipped wordt gezegd dat het kaartje 180 graden moet draaien.
+
+```js
+ let flipped = false
+```
+
+Toen ik de code op de juiste manier om de for each loop voor de members had gezet, draaide alle member tegelijk. Ik kwam erachter dat ze allemaal tegelijk draaide omdat het om de hele loop heen stond. Vervolgens heb ik in javascript ook een for each loop geschreven voor het draaien van ieder kaartje. Dat heb ik gedaan door een [array](https://github.com/Maaike0904/your-tribe-for-life-squad-page/blob/180d2c94d0fef04340179ad5d382122a0e8c15cd/src/lib/slices/Members/index.svelte#L6) aan te maken, en een functie die de status van de kaartjes toggled naar true of false. 
+
+```js
+
+function toggleCard(index) {
+    flippedStates[index] = !flippedStates[index];
+  }
+
+```
+
+
+
+## Bronnen
+
+https://codesandbox.io/s/css-flip3d-card-with-two-images-svelte-2gl9c?file=/App.svelte
